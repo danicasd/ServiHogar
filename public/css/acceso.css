@@ -1,0 +1,123 @@
+/* =========================
+   CONTENIDO
+========================= */
+
+.acceso {
+    padding: 1.5rem 0;
+    display: flex;
+    align-items: center;
+    background-color: var(--verde-claro);
+}
+
+
+/* =========================
+   TARJETA DEL FORMULARIO
+========================= */
+
+.formulario-acceso {
+    background-color: var(--blanco);
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 15px rgba(4, 66, 94, 0.15);
+    text-align: center;
+}
+
+.icono-acceso {
+    font-size: 2rem;
+    color: var(--verde);
+    margin-bottom: .5rem;
+}
+
+.formulario-acceso h1 {
+    color: var(--azul);
+    font-size: 1.8rem;
+    margin-bottom: .5rem;
+}
+
+.texto-acceso {
+    margin-bottom: 1rem;
+    font-size: .95rem;
+}
+
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.formulario-acceso .form-label {
+    color: var(--azul);
+    font-weight: bold;
+    margin-bottom: .3rem;
+}
+
+.formulario-acceso .form-control {
+    padding: .6rem .8rem;
+    border: 1px solid #cccccc;
+    border-radius: .5rem;
+}
+
+.formulario-acceso .form-control:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 .2rem rgba(76, 174, 123, 0.20);
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.boton-acceso {
+    padding: .7rem;
+    background-color: var(--verde);
+    color: var(--azul);
+    border: none;
+    border-radius: 2rem;
+    font-weight: bold;
+}
+
+.boton-acceso:hover {
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+
+/* =========================
+   CAMBIO DE FORMULARIO
+========================= */
+
+.cambio-formulario {
+    margin-top: 1rem;
+    margin-bottom: 0;
+    font-size: .95rem;
+}
+
+.cambio-formulario a {
+    color: var(--azul);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.cambio-formulario a:hover {
+    color: var(--azul);
+}
+
+
+/* =========================
+   DISEÑO RESPONSIVO
+========================= */
+
+@media (max-width: 576px) {
+
+    .acceso {
+        padding: 1.5rem 0;
+    }
+
+    .formulario-acceso {
+        padding: 1.5rem;
+    }
+
+    .formulario-acceso h1 {
+        font-size: 1.6rem;
+    }
+
+}

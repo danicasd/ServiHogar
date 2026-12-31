@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1100"
+   height="360"
+   viewBox="0 0 1100 360"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="ServiHogar_logo.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs9" />
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.6118182"
+     inkscape:cx="549.99999"
+     inkscape:cy="180.23124"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="2391"
+     inkscape:window-y="64"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg9" />
+  <title
+     id="title1">ServiHogar - Casa con llave inglesa</title>
+  <!-- ISOTIPO -->
+  <g
+     transform="translate(35 25)"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="g8">
+    <!-- Casa -->
+    <path
+       d="M35 150 L145 50 L255 150"
+       fill="none"
+       stroke="#04425E"
+       stroke-width="18"
+       id="path1" />
+    <path
+       d="M65 125 V285 H225 V125"
+       fill="none"
+       stroke="#04425E"
+       stroke-width="18"
+       id="path2" />
+    <path
+       d="M205 103 V60 H235 V130"
+       fill="none"
+       stroke="#04425E"
+       stroke-width="16"
+       id="path3" />
+    <!-- Ventana -->
+    <g
+       fill="#04425E"
+       id="g6">
+      <rect
+         x="130"
+         y="115"
+         width="18"
+         height="18"
+         rx="2"
+         id="rect3" />
+      <rect
+         x="154"
+         y="115"
+         width="18"
+         height="18"
+         rx="2"
+         id="rect4" />
+      <rect
+         x="130"
+         y="139"
+         width="18"
+         height="18"
+         rx="2"
+         id="rect5" />
+      <rect
+         x="154"
+         y="139"
+         width="18"
+         height="18"
+         rx="2"
+         id="rect6" />
+    </g>
+    <!-- Llave inglesa claramente reconocible -->
+    <g
+       transform="rotate(-38,341.30294,76.026315)"
+       id="g7">
+      <!-- mango -->
+      <path
+         d="m 98.859396,98.803431 v 92.771149 c 0,11.49377 9.030824,20.52459 20.524594,20.52459 11.49377,0 20.52459,-9.03082 20.52459,-20.52459 V 98.803431 Z"
+         fill="#4cae7b"
+         id="path6"
+         style="stroke-width:0.820984" />
+      <!-- agujero del mango -->
+      <circle
+         cx="119.4437"
+         cy="186.21579"
+         r="10"
+         fill="#ffffff"
+         id="circle6" />
+      <!-- cabeza abierta de llave -->
+      <path
+         d="M 110.0425,110.08944 C 89.044353,104.8858 74.340793,85.812118 75.370542,63.208145 76.207213,44.842417 86.065851,30.426895 100.57949,22.593998 l 1.34524,32.62193 26.84221,1.222828 4.30576,-32.364494 c 15.15408,9.184443 24.33536,25.17519 23.49869,43.540919 -1.09411,24.016721 -21.03506,42.219979 -46.52889,42.474259 z"
+         fill="#4cae7b"
+         id="path7" />
+    </g>
+  </g>
+  <!-- WORDMARK -->
+  <g
+     font-family="Arial, Helvetica, sans-serif"
+     id="g9"
+     transform="translate(-32.261703,33.502539)">
+    <text
+       x="355"
+       y="165"
+       font-size="82px"
+       font-weight="700"
+       letter-spacing="-2"
+       fill="#04425e"
+       id="text8">Servi<tspan
+   fill="#4cae7b"
+   id="tspan8">Hogar</tspan></text>
+    <line
+       x1="360"
+       y1="189.63124"
+       x2="855.8432"
+       y2="189.63124"
+       stroke="#04425e"
+       stroke-width="4.02781"
+       id="line8" />
+    <text
+       x="365"
+       y="235"
+       font-size="27px"
+       font-weight="500"
+       letter-spacing="3"
+       fill="#04425e"
+       id="text9">TU HOGAR EN BUENAS MANOS</text>
+  </g>
+</svg>

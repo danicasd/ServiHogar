@@ -1,0 +1,145 @@
+/* =========================
+   PALETA DE COLORES
+========================= */
+
+:root {
+    --azul: #04425E;
+    --verde: #4CAE7B;
+    --gris: #54646C;
+    --verde-claro: #EAF7F1;
+    --blanco-calido: #F8F7F3;
+    --blanco: #ffffff;
+}
+
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--blanco-calido);
+    color: var(--gris);
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+header {
+    background-color: var(--blanco);
+}
+
+.navbar {
+    padding: .8rem 0;
+}
+
+.navbar-brand .logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+.nav-link {
+    color: var(--gris);
+    margin: 0 .4rem;
+}
+
+.nav-link:hover {
+    color: var(--verde);
+}
+
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+
+.btn-success {
+    background-color: var(--verde);
+    border-color: var(--verde);
+    color: var(--azul);
+}
+
+.btn-success:hover {
+    background-color: var(--azul);
+    border-color: var(--azul);
+    color: var(--blanco);
+}
+
+.btn-outline-success {
+    color: var(--gris);
+    border-color: var(--verde);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--verde);
+    border-color: var(--verde);
+    color: var(--azul);
+}
+
+.acciones-bootstrap .btn {
+    padding: .7rem 1.4rem;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    width: 100%;
+    background-color: var(--azul);
+    padding: 3rem 2rem;
+}
+
+.footer-logo {
+    color: var(--blanco);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: .3rem;
+}
+
+.footer-logo span {
+    color: var(--verde);
+}
+
+footer p {
+    color: var(--blanco);
+    margin-bottom: .5rem;
+}
+
+
+/* =========================
+   DISEÑO RESPONSIVO
+========================= */
+
+@media (max-width: 767.98px) {
+
+    .navbar-brand .logo {
+        width: 160px;
+    }
+
+    footer {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .footer-logo {
+        font-size: 1.7rem;
+    }
+
+}
