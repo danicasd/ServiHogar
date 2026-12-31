@@ -71,19 +71,49 @@
                             mt-3
                             mt-lg-0">
 
-                    <a href="{{ url('/login') }}"
-                       class="btn btn-outline-success rounded-pill">
+                    @guest
 
-                        Iniciar sesión
+                        <a href="{{ route('login') }}"
+                        class="btn btn-outline-success rounded-pill">
 
-                    </a>
+                            Iniciar sesión
 
-                    <a href="{{ url('/register') }}"
-                       class="btn btn-success rounded-pill">
+                        </a>
 
-                        Registrarse
+                        <a href="{{ route('register') }}"
+                        class="btn btn-success rounded-pill">
 
-                    </a>
+                            Registrarse
+
+                        </a>
+
+                    @endguest
+
+                    @auth
+
+                        <a href="{{ route('dashboard') }}"
+                        class="btn btn-success rounded-pill">
+
+                            <i class="fa-solid fa-user me-1"></i>
+
+                            Mi cuenta
+
+                        </a>
+
+                        <form method="POST" action="{{ route('logout') }}">
+
+                            @csrf
+
+                            <button type="submit"
+                                    class="btn btn-outline-success rounded-pill w-100">
+
+                                Cerrar sesión
+
+                            </button>
+
+                        </form>
+
+                    @endauth
 
                 </div>
 

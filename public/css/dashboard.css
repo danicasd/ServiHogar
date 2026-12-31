@@ -1,0 +1,128 @@
+/* PANEL DEL CLIENTE */
+
+.dashboard {
+    background-color: var(--blanco-calido);
+    padding: 3rem 0;
+}
+
+/* Bienvenida */
+
+.bienvenida-dashboard {
+    background-color: var(--verde-claro);
+    padding: 2rem;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+}
+
+.bienvenida-dashboard h1 {
+    color: var(--azul);
+    font-size: 2rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.bienvenida-dashboard p {
+    color: var(--gris);
+    margin-bottom: 0;
+}
+
+/* Tarjetas */
+
+.tarjeta-dashboard {
+    background-color: var(--blanco);
+    border-radius: 20px;
+    padding: 2rem;
+    height: 100%;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .06);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icono-dashboard {
+    color: var(--verde);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.tarjeta-dashboard h2 {
+    color: var(--azul);
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.tarjeta-dashboard p {
+    color: var(--gris);
+    margin-bottom: 1.5rem;
+}
+
+.tarjeta-dashboard .btn {
+    margin-top: auto;
+}
+
+/* Secciones del panel */
+
+.seccion-dashboard {
+    background-color: var(--blanco);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .06);
+}
+
+.seccion-dashboard h2 {
+    color: var(--azul);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* Estado vacío */
+
+.estado-vacio {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.estado-vacio i {
+    color: var(--verde);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.estado-vacio p {
+    color: var(--gris);
+}
+
+/* Datos de la cuenta */
+
+.etiqueta-dato {
+    color: var(--azul);
+    font-weight: 600;
+    margin-bottom: .3rem;
+}
+
+#datos-cuenta p {
+    overflow-wrap: anywhere;
+}
+
+/* Diseño responsivo */
+
+@media (max-width: 576px) {
+
+    .dashboard {
+        padding: 1.5rem 0;
+    }
+
+    .bienvenida-dashboard,
+    .tarjeta-dashboard,
+    .seccion-dashboard {
+        padding: 1.5rem;
+    }
+
+    .bienvenida-dashboard h1 {
+        font-size: 1.6rem;
+    }
+
+}

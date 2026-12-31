@@ -28,7 +28,37 @@
                             Accede a tu cuenta de ServiHogar.
                         </p>
 
-                        <form method="POST" action="{{ url('/login') }}">
+                        <!-- Mensaje de registro exitoso -->
+                        @if (session('success'))
+
+                            <div class="alert alert-success" role="alert">
+
+                                {{ session('success') }}
+
+                            </div>
+
+                        @endif
+
+                        <!-- Mensajes de validación -->
+                        @if ($errors->any())
+
+                            <div class="alert alert-danger text-start" role="alert">
+
+                                <ul class="mb-0">
+
+                                    @foreach ($errors->all() as $error)
+
+                                        <li>{{ $error }}</li>
+
+                                    @endforeach
+
+                                </ul>
+
+                            </div>
+
+                        @endif
+
+                        <form method="POST" action="{{ route('login.authenticate') }}">
 
                             @csrf
 
@@ -43,6 +73,7 @@
                                        class="form-control"
                                        id="email"
                                        name="email"
+                                       value="{{ old('email') }}"
                                        placeholder="tu@correo.com"
                                        autocomplete="email"
                                        required>

@@ -28,7 +28,26 @@
                             Regístrate para comenzar a utilizar ServiHogar.
                         </p>
 
-                        <form method="POST" action="{{ url('/register') }}">
+                        <!-- Mensajes de validación -->
+                        @if ($errors->any())
+
+                            <div class="alert alert-danger text-start" role="alert">
+
+                                <ul class="mb-0">
+
+                                    @foreach ($errors->all() as $error)
+
+                                        <li>{{ $error }}</li>
+
+                                    @endforeach
+
+                                </ul>
+
+                            </div>
+
+                        @endif
+
+                        <form method="POST" action="{{ route('register.store') }}">
 
                             @csrf
 
@@ -43,6 +62,7 @@
                                        class="form-control"
                                        id="name"
                                        name="name"
+                                       value="{{ old('name') }}"
                                        placeholder="Escribe tu nombre"
                                        autocomplete="name"
                                        required>
@@ -50,7 +70,7 @@
                             </div>
 
                             <!-- Correo -->
-                            <div class="mb-2} text-start">
+                            <div class="mb-2 text-start">
 
                                 <label for="email" class="form-label">
                                     Correo electrónico
@@ -60,6 +80,7 @@
                                        class="form-control"
                                        id="email"
                                        name="email"
+                                       value="{{ old('email') }}"
                                        placeholder="tu@correo.com"
                                        autocomplete="email"
                                        required>
